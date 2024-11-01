@@ -3,6 +3,7 @@
    - [ ] Migrate content to Plone 5.1
    - [ ] Migrate Python 2 to Python 3
    - [ ] Fix replace everything that breaks or is unsupported
+- [ ] Upgrade to Plone 6?
 - [ ] Add NYU Global Navigation
 - [ ] Add NYU cookie consent solution (OneTrust)
 - [ ] Replace Google Analytics with [Plausible Analytics](https://plausible.io/)
