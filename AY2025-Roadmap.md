@@ -1,0 +1,16 @@
+- [ ] Upgrade to Plone 5.1
+   - [ ] Migrate content to Plone 5.0
+   - [ ] Migrate content to Plone 5.1
+   - [ ] Migrate Python 2 to Python 3
+   - [ ] Fix replace everything that breaks or is unsupported
+      - [ ] Front page slider implementation is not supported: need to redesign or replace
+- [ ] Add NYU Global Navigation
+- [ ] Add NYU cookie consent solution (OneTrust)
+- [ ] Replace Google Analytics with [Plausible Analytics](https://plausible.io/)
+- [ ] Enhance accessibility
+   - [ ] Add user-selectable dark mode
+   - [ ] Achieve WCAG 2.1 AA compliance according to NYU automated testing tools
+   - [ ] Achieve WCAG 2.1 AA compliance according to NYU-approved manual testing regime
+   - [ ] Establish accessibility request process for grandfathered or unexpectedly non-compliant content
+   - [ ] Establish process for PDF mitigation
+- [ ] Establish and complete first round of author/editor training
